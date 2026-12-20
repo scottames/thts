@@ -7,7 +7,7 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/alecthomas/chroma/v2/quick"
+	"github.com/alecthomas/chroma/v3/quick"
 	"github.com/muesli/termenv"
 	"github.com/scottames/thts/internal/config"
 	"github.com/scottames/thts/internal/ui"
